@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://jazzy-mermaid-cc5180.netlify.app/sitemap.xml
